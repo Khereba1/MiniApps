@@ -11,7 +11,7 @@ writing code, and say honestly what you did not verify.
 
 ## 1. The app
 
-- **Name:** MiniApps (ميني ابس) · **version 1.0** (`versionCode 1`)
+- **Name:** MiniApps · **version 1.0** (`versionCode 1`)
 - **applicationId / namespace:** `com.miniapps.app` (this app is the one exception to the family
   package rule; do not rename it, the installed app would become a second app)
 - **SDK:** minSdk 24, targetSdk 34, compileSdk 35
